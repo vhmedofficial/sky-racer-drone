@@ -1,5 +1,7 @@
-# sky-racer-drone# 
-Sky-Racer ESP32 Micro-Quadcopter Firmware
+# sky-racer-drone
+---
+
+# Sky-Racer ESP32 Micro-Quadcopter Firmware
 
 Custom firmware and hardware documentation for my **Sky-Racer Micro-Quadcopter** built with a **Seeed Studio XIAO ESP32-S3** (flight controller), an **ESP32-C3 Super Mini** (handheld transmitter), a custom **KiCad PCB** with a 5V boost converter, and a trimmed 3D-printed chassis (reduced from 109g to 98g).
 
